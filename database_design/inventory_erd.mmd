@@ -1,0 +1,72 @@
+erDiagram
+    CATEGORIES ||--o{ PRODUCTS : contains
+    SUPPLIERS ||--o{ PRODUCTS : supplies
+    SUPPLIERS ||--o{ PURCHASES : receives
+    PURCHASES ||--|{ PURCHASE_ITEMS : includes
+    PRODUCTS ||--o{ PURCHASE_ITEMS : purchased
+    SALES ||--|{ SALE_ITEMS : includes
+    PRODUCTS ||--o{ SALE_ITEMS : sold
+    PRODUCTS ||--o{ STOCK_MOVEMENTS : records
+
+    CATEGORIES {
+        int category_id PK
+        string category_name
+        string description
+    }
+    SUPPLIERS {
+        int supplier_id PK
+        string supplier_name
+        string contact_person
+        string phone
+        string email
+        string address
+    }
+    PRODUCTS {
+        int product_id PK
+        string product_name
+        int category_id FK
+        int supplier_id FK
+        float purchase_price
+        float selling_price
+        int quantity
+        int reorder_level
+        datetime created_at
+    }
+    PURCHASES {
+        int purchase_id PK
+        int supplier_id FK
+        datetime purchase_date
+        float total_amount
+        string status
+    }
+    PURCHASE_ITEMS {
+        int purchase_item_id PK
+        int purchase_id FK
+        int product_id FK
+        int quantity
+        float unit_cost
+        float subtotal
+    }
+    SALES {
+        int sale_id PK
+        string customer_name
+        datetime sale_date
+        float total_amount
+    }
+    SALE_ITEMS {
+        int sale_item_id PK
+        int sale_id FK
+        int product_id FK
+        int quantity
+        float unit_price
+        float subtotal
+    }
+    STOCK_MOVEMENTS {
+        int movement_id PK
+        int product_id FK
+        string movement_type
+        int quantity
+        string reference_id
+        datetime movement_date
+        string remarks
+    }

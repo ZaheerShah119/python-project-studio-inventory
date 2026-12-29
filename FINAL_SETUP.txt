@@ -1,0 +1,9 @@
+FINAL PROJECT SETUP
+1. Extract this ZIP.
+2. Copy the files/folders into your existing python-project-studio-inventory folder, replacing same-named files.
+3. Keep your existing data only if it is valid JSON and you want to preserve it; otherwise back it up first.
+4. Open CMD in the project folder and run: python main.py
+5. Run automated checks: python -m unittest discover -s tests -v
+6. Add genuine screenshots to screenshots/ and fill in your author details in README.md.
+7. Render database_design/inventory_erd.mmd to a PNG if the instructor requires an image file.
+8. Review every module and be ready to explain it; do not claim manual tests passed until you run them.

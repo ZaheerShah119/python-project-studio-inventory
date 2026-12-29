@@ -1,0 +1,10 @@
+[
+    {
+        "supplier_name": "ABC Electronics",
+        "contact_person": "Ali Ahmed",
+        "phone": "03001234567",
+        "email": "abc@gmail.com",
+        "address": "Sahiwal, Pakistan",
+        "supplier_id": 1
+    }
+]
