@@ -140,6 +140,6 @@ Only mark tests Pass after you have actually performed them. Add your observed r
 - Future work could include a graphical interface, exportable PDF/CSV reports, backups and stronger automated integration tests.
 
 ## 14. Author
-- Full Name: **[Enter your full name]**
-- GitHub Username: **[Enter your GitHub username]**
-- Email: **[Enter your academic or preferred email]**
+- Full Name: **[Zaheer Shah]**
+- GitHub Username: **[ZaheerShah119]**
+- Email: **[syedzaheershah2026@gmail.com]**
